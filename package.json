@@ -1,0 +1,42 @@
+{
+  "name": "@msis/opencode-token-usage",
+  "version": "1.0.0",
+  "description": "OpenCode Desktop GUI plugin showing Go limits, Console budgets, token speed, today's usage, model reports, and local history in the title bar and a session panel",
+  "license": "MIT",
+  "author": "msis",
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "opencode-desktop",
+    "tokens",
+    "usage",
+    "gui-plugin"
+  ],
+  "exports": {
+    "./gui-experimental": "./plugin.toml"
+  },
+  "files": [
+    "plugin.toml",
+    "init.js",
+    "view.js",
+    "data.js",
+    "format.js",
+    "icons",
+    "tsconfig.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "typecheck": "tsc --noEmit --checkJs"
+  },
+  "dependencies": {
+    "@opencode/plugin": "latest"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
