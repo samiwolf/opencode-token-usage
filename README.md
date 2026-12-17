@@ -10,32 +10,52 @@ It lives inside OpenCode Desktop, works on Windows, macOS, and Linux, and needs
 
 ## Install
 
-**Requires OpenCode Desktop 2.6.0 or newer** (tested on 2.6.1).
+**Requires OpenCode Desktop 2.6.0 or newer and OpenCode CLI 2.6.0 or newer**
+(tested on 2.6.1). The `opencode plugin add` command in older CLI versions
+(such as 2.5.1) cannot recognise Psychoscript GUI plugins yet.
 
-1. Run:
+1. Check your CLI version (and update it if needed):
+
+   ```sh
+   opencode --version
+   npm install -g @opencode/cli@latest
+   ```
+
+   Skip the install line if `opencode --version` already reports `2.6.0` or newer.
+
+2. Install the plugin:
 
    ```sh
    opencode plugin add @msis/opencode-token-usage
    ```
 
-2. Fully quit and reopen OpenCode Desktop.
+3. Fully quit and reopen OpenCode Desktop.
 
-3. When OpenCode asks **Enable plugin "Token Usage"?**, approve it. The plugin
+4. When OpenCode asks **Enable plugin "Token Usage"?**, approve it. The plugin
    declares zero capabilities, so it is shown as read-only access.
 
-4. Hover the **round icon at the far right of the title bar**. It expands to show
+5. Hover the **round icon at the far right of the title bar**. It expands to show
    your live summary, for example:
 
    ```text
    5h 23% · wk 11% · mo 14% · 103 tok/s
    ```
 
-5. **Click the pill** to open the **Token usage** side panel in the current
+6. **Click the pill** to open the **Token usage** side panel in the current
    session.
 
 If `opencode` is not recognized in your terminal, open a new terminal so the
 updated PATH is picked up, or use the `opencode` CLI installed with OpenCode
 2.6+.
+
+If `opencode plugin add` says **Plugin package has no server, GUI, or TUI
+entrypoint**, your global CLI is usually still on an older version. Run:
+
+```sh
+npm install -g @opencode/cli@latest
+opencode --version
+opencode plugin add @msis/opencode-token-usage
+```
 
 ## Usage
 
