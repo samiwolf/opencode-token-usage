@@ -1,6 +1,6 @@
 {
   "name": "@msis/opencode-token-usage",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "OpenCode Desktop GUI plugin showing Go limits, Console budgets, token speed, today's usage, model reports, and local history in the title bar and a session panel",
   "license": "MIT",
   "author": "msis",
