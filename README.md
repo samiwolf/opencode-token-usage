@@ -8,6 +8,10 @@ speed and usage, and local history charts.
 It lives inside OpenCode Desktop, works on Windows, macOS, and Linux, and needs
 **no privileged plugin capabilities**.
 
+| Project | Version | Total Downloads | Monthly Downloads |
+|--|--|--|--|
+| [opencode-token-usage](https://github.com/samiwolf/opencode-token-usage) | [![npm version](https://img.shields.io/npm/v/@msis/opencode-token-usage.svg?style=flat)](https://www.npmjs.com/package/@msis/opencode-token-usage) | ![Total Downloads](https://img.shields.io/npm/dt/@msis/opencode-token-usage.svg) | ![Monthly Downloads](https://img.shields.io/npm/dm/@msis/opencode-token-usage.svg) |
+
 ## Install
 
 **Requires OpenCode Desktop 2.6.0 or newer and OpenCode CLI 2.6.0 or newer**
@@ -34,8 +38,13 @@ It lives inside OpenCode Desktop, works on Windows, macOS, and Linux, and needs
 4. When OpenCode asks **Enable plugin "Token Usage"?**, approve it. The plugin
    declares zero capabilities, so it is shown as read-only access.
 
-5. Hover the **round icon at the far right of the title bar**. It expands to show
-   your live summary, for example:
+5. Find the **round icon** and hover it. Its position follows the tab layout:
+   - **Side tabs** (the default): at the **bottom of the left sidebar**, in its
+     footer.
+   - **Top tabs**: at the **far right of the title bar** (switch with
+     **Settings › Navigation › Tab position: Top**).
+
+   Hovering (or focusing) it expands your live summary, for example:
 
    ```text
    5h 23% · wk 11% · mo 14% · 103 tok/s
@@ -59,7 +68,9 @@ opencode plugin add @msis/opencode-token-usage
 
 ## Usage
 
-- **Title bar pill**
+- **Usage pill**
+  - Sits at the end of the title bar with top tabs, or in the left sidebar
+    footer with side tabs (the default layout).
   - Rests as a round icon and expands on hover or keyboard focus to show the
     selected summary.
   - Click it to open or close the Token usage panel.

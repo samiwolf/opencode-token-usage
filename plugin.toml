@@ -3,7 +3,7 @@ id = "open-token"
 name = "Token Usage"
 version = "1.0.0"
 contract = "1.15"
-description = "Token usage, limits, and speed in the title bar and a session panel"
+description = "Token usage, limits, and speed in the title bar or sidebar footer and a session panel"
 entry = "init.js"
 license = "MIT"
 
